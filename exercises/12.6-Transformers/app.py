@@ -5,6 +5,11 @@ incoming_ajax_data = [
     { "name": 'Hilary', "last_name": 'Mccafee' },
     { "name": 'Bobby', "last_name": 'Mc birth' }
 ]
+def data_transformer(zsy):
+        return zsy["name"]+" "+zsy["last_name"]
+        print(list(map(data_transformer,incoming_ajax_data)))
+            
+
 
 # Your code here
 

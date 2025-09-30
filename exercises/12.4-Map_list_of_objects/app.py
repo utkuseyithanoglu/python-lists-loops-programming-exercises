@@ -15,9 +15,9 @@ def calculate_age(date_of_birth):
 
 def format_greeting(person):
     # Your code here
-    return person["name"]
+    return " 'Hello, my name is " +person ["name"] +" and I am " + (str(calculate_age(person["birth_date"]))) +" years old'"
 
 
 name_list = list(map(format_greeting, people))
-
-print(name_list)
+for i in name_list:
+    print(i)

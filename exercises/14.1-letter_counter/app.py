@@ -3,6 +3,11 @@ par = "Lorem ipsum dolor sit amet consectetur adipiscing elit Curabitur eget bib
 counts = {}
 
 # Your code here
+for i in par:
+    if i == " ":
+        continue
+    counts.setdefault(i.lower(), 0)
+    counts[i.lower()]+=1
 
 
 print(counts)

@@ -8,6 +8,13 @@ tasks = [
 	{ "label": 'Read a book', "done": True },
 	{ "label": 'Make a trip', "done": False }
 ]
+def zsy(z):
+   if z["done"]==True:   	  
+   	return z
+new=list(filter(zsy,tasks))
+print(new)
+# Your code here
+
 
 
 # Your code here

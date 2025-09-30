@@ -4,5 +4,8 @@ contact = {
     "email": "test@test.com"
 }
 
+for zsy in contact.keys():
+  print(f"{zsy}: {contact[zsy]}")
+
 # Your code here
 
